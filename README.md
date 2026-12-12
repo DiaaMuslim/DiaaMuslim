@@ -1,93 +1,99 @@
-# 👋 Hey, I'm Diaa Muslim!
+<img src="images/svg/header_en.svg"></img>
 
-\<h1 align="center">Welcome to My Digital World!\</h1>
+<table align="right">
+ <tr><td><a href="README.md"><img src="images/us-flag.png" height="13"> English</a></td></tr>
+ <tr><td><a href="README_fr.md"><img src="images/fr-flag.png" height="13"> Français</a></td></tr>
+ <tr><td><a href="README_pt.md"><img src="images/br-flag.png" height="13"> Português</a></td></tr>
+</table>
 
-\<p align="center">   \<img src="[https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif](https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif)" width="30px"> \</p>
+### :space_invader: &nbsp;About Me
 
-\<p align="center">   \<b>Artificial Intelligence Enthusiast | Machine Learning Learner | Python Programmer\</b> \</p>
+&nbsp;&nbsp;&nbsp; :technologist: &nbsp;Hi, I'm **Diaa Muslim** — a beginner in Python programming working toward becoming a Machine Learning Engineer.\
+&nbsp;&nbsp;&nbsp; :seedling: &nbsp;Curious about science, mathematics, and understanding the universe.\
+&nbsp;&nbsp;&nbsp; :heartbeat: &nbsp;Interested in artificial intelligence, machine learning, algorithms, and data science.\
+&nbsp;&nbsp;&nbsp; :writing_hand: &nbsp;Exploring philosophy, logic and critical thinking, and world history alongside computer science.\
+&nbsp;&nbsp;&nbsp; :hammer_and_wrench: &nbsp;Building core foundations in Python, OOP, data structures and algorithms, and AI/ML fundamentals.
 
----
+<p align="center">
+  <a href="mailto:YOUR_EMAIL@example.com?subject=Hello%20Diaa%20Muslim"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+</p>
 
-## 🧠 About Me
+<hr/>
 
-I'm Diaa Muslim, an aspiring AI and Machine Learning Engineer with a strong interest in understanding how technology, intelligence, and the human mind work.
+<details>
+  <summary><b>:computer: &nbsp;Current Learning &amp; Core Focus</b></summary>
+  <br/>
 
-I'm currently building my programming foundations and exploring the world of Artificial Intelligence.
+![Python](https://img.shields.io/badge/PYTHON-3776AB.svg?&style=flat&logo=python&logoColor=white)&nbsp;
+![Object-Oriented Programming](https://img.shields.io/badge/OOP-02569B.svg?&style=flat&logo=python&logoColor=white)&nbsp;
+![Data Structures & Algorithms](https://img.shields.io/badge/DATA%20STRUCTURES%20%26%20ALGORITHMS-007396.svg?&style=flat&logo=opensourceinitiative&logoColor=white)&nbsp;
+![Mathematics for ML](https://img.shields.io/badge/MATH%20FOR%20ML-316192.svg?&style=flat&logo=wolframmathematica&logoColor=white)&nbsp;
+![AI Fundamentals](https://img.shields.io/badge/AI%20FUNDAMENTALS-2496ED.svg?&style=flat&logo=google-cloud&logoColor=white)&nbsp;
+![Machine Learning Fundamentals](https://img.shields.io/badge/ML%20FUNDAMENTALS-6DB33F.svg?&style=flat&logo=scikit-learn&logoColor=white)&nbsp;
 
-I believe in continuous learning, critical thinking, and understanding things from their fundamentals.
-
-## 💻 Technologies & Interests
-
-- 🤖 Artificial Intelligence (AI)
-- 🧠 Machine Learning
-- 🐍 Python Programming
-- 📊 Data Science
-- 🧮 Mathematics & Algorithms
-- 💡 Problem Solving
-
-## 📚 Other Interests
-
-Beyond programming and technology, I enjoy exploring:
-
-- 🏛️ Philosophy and Existentialism
-- ⚖️ Logic and Critical Thinking
-- 🌍 World History
-- 📖 Human Knowledge and Science
-- 🔬 Understanding the nature of reality and existence
-
-## 🚀 Currently Learning
-
+<!-- 
+Current Level: Beginner in Python programming.
+Goal: Become a Machine Learning Engineer and work in Artificial Intelligence.
+Current Learning:
 - Python Programming
-- Data Structures & Algorithms
 - Object-Oriented Programming (OOP)
+- Data Structures and Algorithms
 - Mathematics for Machine Learning
-- Fundamentals of Artificial Intelligence
-- Machine Learning Concepts
+- Artificial Intelligence Fundamentals
+- Machine Learning Fundamentals
+-->
+</details>
 
-## 🎯 My Goal
+<!-- 
+Technical Interests:
+- Artificial Intelligence
+- Machine Learning
+- Python
+- Data Science
+- Algorithms
+- Computer Science
 
-My long-term goal is to become a professional AI Engineer, develop intelligent systems, and contribute to the future of Artificial Intelligence.
+Personal Interests:
+- Philosophy
+- Logic and Critical Thinking
+- World History
+- Mathematics
+- Science and Understanding the Universe
+-->
 
-I believe that understanding the fundamentals is more important than simply learning how to use tools.
+<details>
+  <summary><b>:brain: &nbsp;Technical &amp; Personal Interests</b></summary>
+  <br/>
 
-## 🐍 A Little About Me in Python
+![Artificial Intelligence](https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-121011.svg?&style=flat&logo=github&logoColor=white)&nbsp;
+![Machine Learning](https://img.shields.io/badge/MACHINE%20LEARNING-0095D5.svg?&style=flat&logo=python&logoColor=white)&nbsp;
+![Python](https://img.shields.io/badge/PYTHON-3776AB.svg?&style=flat&logo=python&logoColor=white)&nbsp;
+![Data Science](https://img.shields.io/badge/DATA%20SCIENCE-02569B.svg?&style=flat&logo=pandas&logoColor=white)&nbsp;\
+![Algorithms](https://img.shields.io/badge/ALGORITHMS-2496ED.svg?&style=flat&logo=c%2B%2B&logoColor=white)&nbsp;
+![Computer Science](https://img.shields.io/badge/COMPUTER%20SCIENCE-323330.svg?&style=flat&logo=linux&logoColor=white)&nbsp;\
+![Mathematics](https://img.shields.io/badge/MATHEMATICS-4479A1.svg?&style=flat&logo=wolframmathematica&logoColor=white)&nbsp;
+![Philosophy](https://img.shields.io/badge/PHILOSOPHY-777BB4.svg?&style=flat&logo=bookstack&logoColor=white)&nbsp;\
+![Logic & Critical Thinking](https://img.shields.io/badge/LOGIC%20%26%20CRITICAL%20THINKING-00979D.svg?&style=flat&logo=gitbook&logoColor=white)&nbsp;
+![World History](https://img.shields.io/badge/WORLD%20HISTORY-A81C7D.svg?&style=flat&logo=wikipedia&logoColor=white)&nbsp;
+![Science & The Universe](https://img.shields.io/badge/SCIENCE%20%26%20THE%20UNIVERSE-3C3C3D.svg?&style=flat&logo=nasa&logoColor=white)&nbsp;
 
-```python
-class WhoAmI:
-    def __init__(self):
-        self.name = "Diaa Muslim"
-        self.role = "Aspiring AI Engineer"
+</details>
 
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Python",
-            "Philosophy",
-            "Logic",
-            "History"
-        ]
+<details>
+  <summary><b>:gear: &nbsp;GitHub Statistics</b></summary>
+  <br/>
+    <p align="center">
+        <img height="137px" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=nightowl" />
+    </p>
+    <p align="center">
+        <img height="137px" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&line_height=21&theme=nightowl" /> <img height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&hide=html&hide_title=true&hide_border=true&layout=compact&langs_count=8&theme=nightowl" />
+    </p>
+</details>
 
-        self.current_focus = [
-            "Learning Python",
-            "Data Structures",
-            "Algorithms",
-            "Mathematics"
-        ]
+<hr/>
 
-    def ambition(self):
-        return "Build intelligent systems and never stop learning."
-
-
-me = WhoAmI()
-print(me.ambition())
-```
-
-## 💭 My Philosophy
-
-"Understanding why something works is more valuable than simply knowing how to use it."
-
----
-
-\<p align="center">
-&#x20; \<b>Learning today. Building tomorrow. 🚀\</b>
-\</p>
+<p align="right">
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=plastic&label=Views"><img>
+<img src="https://badges.pufler.dev/visits/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME?color=black&logo=github" />
+</p>
